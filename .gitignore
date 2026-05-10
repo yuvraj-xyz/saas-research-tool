@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+
+# Environment secrets
+.env
+.env.local
+
+# Reports output (generated content — exclude from source control)
+reports/
+public/screenshots/
+
+# Images (generated screenshots, reference images)
+*.png
+*.jpg
+*.jpeg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/settings.json
+.idea/
+*.suo
+*.user

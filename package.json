@@ -1,0 +1,31 @@
+{
+  "name": "prospect-research-cli",
+  "version": "1.0.0",
+  "description": "Prospect research CLI for SaaS motion designers — scrapes, screenshots, and AI-analyzes landing pages",
+  "main": "dist/prospect.js",
+  "bin": {
+    "prospect": "dist/prospect.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/prospect.ts",
+    "dev": "ts-node src/prospect.ts",
+    "serve": "ts-node src/server.ts",
+    "serve:prod": "npm run build && node dist/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "puppeteer": "^22.15.0"
+  },
+  "devDependencies": {
+    "@types/cheerio": "^0.22.35",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.17.57",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
